@@ -1,0 +1,444 @@
+[
+  {
+    "id": 20,
+    "eventName": "U19 YL",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "Real Madrid",
+    "subtitle": "Chelsea",
+    "date": "2026-02-25",
+    "time": "09:30 PM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://fpm.sla.homes/sla/1-699b2f0e761cdece33f6657a.m3u8?auth_key=1772053203-0-0-bd41ce72ed6bbf9db579851c632d82a3" },
+      { "name": "Server 2 HD", "url": "https://pull.niues.live/live/stream-472241_lhd.m3u8?auth_key=1772035176-0-0-5d189c7286a27471142855ccf3c58bc3" },
+      { "name": "Server 3 HD", "url": "https://live.95tv.live/channel/3/playlist.m3u8" },
+      { "name": "Server 4 HD", "url": "https://pull.mmchari.xyz/live/live_10146_1080p.m3u8?txSecret=3573f7b40826efcebf92f8c0e18f8ecf&txTime=699b1aa4" }
+    ]
+  },
+
+{
+    "id": 21,
+    "eventName": "Champions League",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "Atalanta",
+    "subtitle": "Dortmund",
+    "date": "2026-02-26",
+    "time": "12:15 AM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://cdn4.skygo.mn/live/disk1/SPSPlay/HLSv3-FTA/SPSPlay.m3u8" },
+      { "name": "Server 2 HD", "url": "https://live.95tv.live/channel/25/playlist.m3u8" },
+      { "name": "Server 3 HD", "url": "https://live.95tv.live/channel/3/playlist.m3u8" },
+      { "name": "Server 4 HD", "url": "https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1760891362-0-0-5ad323b75df00efb8f922ff3fc892367" }
+    ]
+  },
+  {
+    "id": 14,
+    "eventName": "Champions League",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "Real Madrid",
+    "subtitle": "Benfica",
+    "date": "2026-02-26",
+    "time": "02:30 AM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://cdn4.skygo.mn/live/disk1/SPSPrime/HLSv3-FTA/SPSPrime.m3u8" },
+      { "name": "Server 2 FHD", "url": "https://live.95tv.live/channel/25/playlist.m3u8" },
+      { "name": "Server 3 HD", "url": "https://live.95tv.live/channel/3/playlist.m3u8" }
+    ]
+  },
+  {
+    "id": 15,
+    "eventName": "Champions League",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "Juventus",
+    "subtitle": "Galatasaray",
+    "date": "2026-02-26",
+    "time": "02:30 AM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://cdn4.skygo.mn/live/disk1/SPSFight/HLSv3-FTA/SPSFight.m3u8" },
+      { "name": "Server 2 FHD", "url": "https://live.95tv.live/channel/25/playlist.m3u8" },
+      { "name": "Server 3 HD", "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1767451590-0-0-e12b69919ade6e05e7251b8475ed677e" },
+      { "name": "Server 4 HD", "url": "https://live.95tv.live/channel/3/playlist.m3u8" }
+    ]
+  },
+  {
+    "id": 16,
+    "eventName": "Champions League",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "PSG",
+    "subtitle": "Monaco",
+    "date": "2026-02-26",
+    "time": "02:30 AM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://cdn4.skygo.mn/live/disk1/SPSFight/HLSv3-FTA/SPSFight.m3u8" },
+      { "name": "Server 2 HD", "url": "https://pull.mmchari.xyz/live/live_10353_720p.m3u8?txSecret=3b58fccdbe875b192e8b05bb2de32f54&txTime=699b5431" },
+      { "name": "Server 3 FHD", "url": "https://saz.blitzen.store/sky.m3u8" }
+    ]
+  },
+  {
+    "id": 17,
+    "eventName": "Bundesliga",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "Freiburg",
+    "subtitle": "Gladbach",
+    "date": "2026-02-22",
+    "time": "09:00 PM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://cdn4.skygo.mn/live/disk1/SPSPlus/HLSv3-FTA/SPSPlus.m3u8" },
+      { "name": "Server 2 FHD", "url": "https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1760887762-0-0-bd308e95f9251580bbe1015467714107" },
+      { "name": "Server 3 HD", "url": "https://pull.niues.live/live/stream-9912060_lhd.m3u8" }
+    ]
+  },
+  {
+    "id": 18,
+    "eventName": "Bundesliga",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "Heidenheim",
+    "subtitle": "Stuttgart",
+    "date": "2026-02-23",
+    "time": "01:00 AM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://cdn4.skygo.mn/live/disk1/SPSPlus/HLSv3-FTA/SPSPlus.m3u8" },
+      { "name": "Server 2 FHD", "url": "https://live.95tv.live/channel/3/playlist.m3u8" },
+      { "name": "Server 3 HD", "url": "https://est.dhscgrsresri.space/xzqwer13/index.m3u8?token=a436673cee2ad745e4efcc3f1049c68a" }
+    ]
+  },
+  {
+    "id": 19,
+    "eventName": "LaLiga",
+    "category": "Football",
+    "status": "Scheduled",
+    "title": "Barcelona",
+    "subtitle": "Levante",
+    "date": "2026-02-22",
+    "time": "09:45 PM",
+    "duration_minutes": 120,
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://pull.mmchari.xyz/live/live_10773_720p.m3u8?txSecret=136bf5c525f8b6bb5be775e798b0dbb4&txTime=699c6d2d" },
+      { "name": "Server 2 FHD", "url": "https://live.95tv.live/channel/10/playlist.m3u8" },
+      { "name": "Server 3 HD", "url": "https://nflarcadia.xyz/bRtT37sn3w/Sx5q6YTgCs/2.m3u8" }
+    ]
+  },
+  {
+    "id": 1,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "Mahar TV",
+    "subtitle": "Movies & Series",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://tv.mahar.live/mahar/website.stream/chunks.m3u8" }
+    ]
+  },
+  {
+    "id": 2,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "MRTV 4",
+    "subtitle": "Movies & Series",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://cdn-live-pyone.secureswiftcontent.com/han/MRTV4/MRTV4/LiveOutput/hvideo-720p.m3u8" }
+    ]
+  },
+  {
+    "id": 3,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "Channel 7",
+    "subtitle": "Movies & Series",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://cdn-live-pyone.secureswiftcontent.com/han/PyonePlay/Channel7/LiveOutput/hvideo-720p.m3u8" }
+    ]
+  },
+  {
+    "id": 4,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "Mahar BawDi",
+    "subtitle": "Movies & Series",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://pplive.comquas.com:5443/LiveApp/streams/rHEBIW7pjQLU1677679374164.m3u8" }
+    ]
+  },
+  {
+    "id": 5,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "Fortune TV",
+    "subtitle": "Movies & Series",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8" }
+    ]
+  },
+  {
+    "id": 6,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "Love Nature",
+    "subtitle": "Movies & Series",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8" }
+    ]
+  },
+  {
+    "id": 9,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Premier Sports 1",
+    "subtitle": "Sport",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://cdn4.skygo.mn/live/disk1/SPSPrime/HLSv3-FTA/SPSPrime.m3u8" }
+    ]
+  },
+  {
+    "id": 10,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Premier Sports 2",
+    "subtitle": "Sport",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://cdn4.skygo.mn/live/disk1/SPSPlay/HLSv3-FTA/SPSPlay.m3u8" }
+    ]
+  },
+  {
+    "id": 11,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Premier Sports 5",
+    "subtitle": "Sport",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://cdn4.skygo.mn/live/disk1/SPSPlus/HLSv3-FTA/SPSPlus.m3u8" }
+    ]
+  },
+  {
+    "id": 22,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 1",
+    "subtitle": "Sport TV",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/24561735.m3u8" }
+    ]
+  },
+  {
+    "id": 23,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 2",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/43612277.m3u8" }
+    ]
+  },
+  {
+    "id": 24,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 3",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/78905744.m3u8" }
+    ]
+  },
+  {
+    "id": 25,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 4",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/14830711.m3u8" }
+    ]
+  },
+  {
+    "id": 26,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 5",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/87379114.m3u8" }
+    ]
+  },
+  {
+    "id": 27,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 6",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/90865415.m3u8" }
+    ]
+  },
+  {
+    "id": 28,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 7",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/79665343.m3u8" }
+    ]
+  },
+  {
+    "id": 29,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 8",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/97312754.m3u8" }
+    ]
+  },
+  {
+    "id": 30,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "Sport TV",
+    "status": "LIVE NOW",
+    "title": "Bein Sport 9",
+    "subtitle": "Bein Sports",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1 HD", "url": "https://live5.k8v4dh5.app/live/82054853.m3u8" }
+    ]
+  },
+  {
+    "id": 7,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "TENNIS",
+    "subtitle": "SPORT",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Server 1", "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8" },
+      { "name": "Server 2", "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8" },
+      { "name": "Server 3", "url": "https://tennischannel-int-samsunguk.amagi.tv/playlist.m3u8" }
+    ]
+  },
+  {
+    "id": 8,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "EDM Mainstage",
+    "subtitle": "EDM",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://mbit1.worldcast.tv/dancetelevisionseven/stream_0.m3u8" }
+    ]
+  },
+  {
+    "id": 12,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "One Championship",
+    "subtitle": "UFC",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://cdn4.skygo.mn/live/disk1/SPSFight/HLSv3-FTA/SPSFight.m3u8" }
+    ]
+  },
+  {
+    "id": 13,
+    "eventName": "LIVE TV",
+    "category": "Entertainment",
+    "subCategory": "LIVE TV",
+    "status": "LIVE NOW",
+    "title": "Mahar Sport",
+    "subtitle": "ESport",
+    "date": "",
+    "time": "NOW",
+    "streamUrls": [
+      { "name": "Watch Now", "url": "https://tv.mahar.live/esports/mahar.stream/esports/mahar1/chunks.m3u8" }
+    ]
+  }
+]
